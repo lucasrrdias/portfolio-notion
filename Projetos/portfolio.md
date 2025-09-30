@@ -80,23 +80,23 @@ Laboratório prático do curso *Monitoramento de Ataques Cibernéticos com Wazuh
         
         Dashboard da plataforma Wazuh Siem onde é possível ter acesso aos hosts conectados no ambiente de produção, sistemas operacionais utilizados pelos hosts, endereços de IP e versão do agent instalado.
         
-        ![image.png](image.png)
+        ![image.png](../imagens/image1.png)
         
 - **Integração de agente ativo (Windows)**
     - O agente Windows está ativo e configurado para coletar logs críticos do host, incluindo eventos de segurança (logons/logoffs, autenticações SSH, logs de uso powershell/CMD e etc), monitoramento de processos via Sysmon e alertas antivírus do Windows Defender, permitindo uma análise mais completa de incidentes e ameaças.
     
-    ![image.png](image%201.png)
+    ![image.png](../imagens/image2.png)
     
 - **Integração de agente ativo (Linux)**
     - O agente Linux está ativo e configurado para coletar logs críticos do host, incluindo autenticações e sessões de usuários (logons/logoffs, uso de sudo/root), eventos do Journald e do sistema (processos, serviços, falhas) e monitoramento de processos via Sysmon/Linux, permitindo uma análise mais completa de incidentes e ameaças.
     
-    ![image.png](image%202.png)
+    ![image.png](../imagens/image3.png)
     
 - **Configuração de alerta/teste**
     
     Implementei uma integração entre o Wazuh e o Discord, permitindo o envio automático de alertas de segurança diretamente para um canal dedicado, simulando o uso de plataformas corporativas como Teams ou Slack.
     
-    ![image.png](image%203.png)
+    ![image.png](../imagens/image4.png)
     
     **Objetivo:** Centralizar notificações em tempo real e facilitar o monitoramento de incidentes.
     
@@ -105,7 +105,7 @@ Laboratório prático do curso *Monitoramento de Ataques Cibernéticos com Wazuh
 - **Mini relatório de simulação de incidente**
     - Captura do incidente efetuada na janela de eventos do agente linux via plataforma SIEM Wazuh.
     
-    ![image.png](image%204.png)
+    ![image.png](../imagens/image5.png)
     
     - **Data/Hora:** 29/09/2025 16:37:07
     
