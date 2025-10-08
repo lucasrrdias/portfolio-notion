@@ -57,7 +57,7 @@ Atualmente, desenvolvo **laboratórios práticos em Wazuh SIEM** e projetos de *
 
 # Projetos
 
-## 🔷 SOC-Monitoramento de Segurança – Wazuh (Lab e Curso) *(Em andamento, 2025)*
+## 🔷 SOC-Monitoramento de Segurança – Wazuh (Lab e Curso)
 
 **Resumo:**
 
@@ -174,3 +174,38 @@ Esta matriz serve como guia inicial para avaliação de riscos de TI, alinhada c
 | Colaboradores / Escritório | Divulgação de informações sensíveis (post-its, documentos expostos) | Média | Médio | Médio | Política de mesa limpa + conscientização + proibição de post-its com senhas |
 | Rede / Navegação de Usuários | Acesso a sites maliciosos ou não autorizados — ZTNA | Média | Médio | Médio | Implementar ZTNA + lista de sites permitidos/denylist + inspeção de tráfego e logs |
 | Acessos Críticos | Credenciais comprometidas em contas privilegiadas | Média | Alto | Alto | MFA obrigatório + uso de cofre de senhas (vault) + revisão periódica de acessos |
+
+## 🔷 Análise de Dados com SQL
+
+Projeto focado em consultas SQL avançadas, aplicando filtros condicionais com WHERE, OR, IN. O objetivo é demonstrar habilidade em extrair e analisar dados de forma precisa, garantindo legibilidade e boas práticas nas queries.
+
+**Principais resultados alcançados:**  
+1. Filtragem de tentativas de login que falharam após as 18:00  
+2. Filtragem de logins com base em datas específicas  
+3. Filtragem de logins com base na localidade  
+4. Filtragem condicional baseada em tipos dentro de uma coluna  
+
+**Ferramentas utilizadas:**  
+- MariaDB (via CLI)  
+- GitHub (para documentação e organização do projeto)
+
+### Queries realizadas
+
+-- 1. Logins falhos após 18:00
+
+![image.png](../imagens/query1.png)
+
+
+-- 2. Logins filtrados por datas específicas
+
+![image.png](../imagens/query2.png)
+
+
+-- 3. Logins filtrados por localidade
+
+![image.png](../imagens/query3.png)
+
+
+-- 4. Filtragem condicional por tipo
+
+![image.png](../imagens/query4.png)
