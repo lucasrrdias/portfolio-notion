@@ -1,4 +1,4 @@
-# Portfólio Lucas Dias –
+# Portfólio Lucas Dias 
 
 Bem-vindo ao meu portfólio de TI, suporte técnico e Segurança da Informação.
 Aqui você encontra meus projetos práticos, laboratórios, dashboards e matriz de risco ISO27001, que demonstram habilidades em suporte, infraestrutura, monitoramento de SOC e análise de dados.
