@@ -5,7 +5,7 @@ Aqui você encontra meus projetos, laboratórios práticos, dashboards e matriz 
 
 ---
 
-## 🔷 Projetos SOC – Wazuh (Lab e Curso) *(Em andamento, 2025)*
+## 🔷 Projetos SOC – Wazuh (Lab e Curso) *(2025)*
 
 Resumo do laboratório prático com dashboards, agentes Windows/Linux e alertas Discord.  
 Clique no link abaixo para ver o projeto completo:
