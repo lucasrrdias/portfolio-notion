@@ -209,3 +209,38 @@ Projeto focado em consultas SQL avançadas, aplicando filtros condicionais com W
 -- 4. Filtragem condicional por tipo
 
 ![image.png](../imagens/query4.png)
+
+
+## 🔷 Diário de Tratamento de Incidentes(Modelo
+
+-Entrada 001– Alteração incomum no Windows Defender (RH / Lucas.inc)
+
+Who: Usuário do RH / Equipe de TI / Possível atacante malicioso
+What: Alteração incomum na configuração do Windows Defender do endpoint
+Where: Lucas.inc – Empresa de segurança da informação e consultoria
+When: 29/09/2025 – 16: 37: 07
+
+Why:
+O incidente foi detectado devido a uma mudança incomum no Windows Defender do endpoint. Possíveis causas:
+
+Atividade maliciosa externa (ataque)
+
+Erro humano do usuário
+
+Teste interno da equipe de TI sem comunicação adequada
+
+Actions / How:
+
+Erro humano / usuário: Restringir permissões de usuários (Power User, PowerShell e CMD) e treinar conscientização
+
+Atacante malicioso: Bloquear portas RDP, restringir privilégios administrativos, monitorar comandos sensíveis
+
+Teste interno da equipe de TI: Documentar alterações, identificar responsáveis, reforçar comunicação de GMUD
+
+Aprendizados / Observações:
+
+Importância da documentação clara e comunicação entre equipes
+
+Controle de permissões e monitoramento contínuo
+
+Triagem de incidentes deve considerar múltiplas causas possíveis
