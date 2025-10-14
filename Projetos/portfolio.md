@@ -19,7 +19,7 @@ Atualmente, desenvolvo **laboratórios práticos em Wazuh SIEM** e projetos de *
 - The Evolution of Cybersecurity – Fortinet (2023)
 - Information Security Awareness – Fortinet (2023)
 - Fundamentos em Cibersegurança – IBSEC (2023)
-
+- Analista SOC – Essentials – IBSEC (2025)
 ---
 
 ## 🧩 Cursos Complementares / Laboratórios
